@@ -9,4 +9,4 @@ Stuff you probably already have:
 
 On to setting up the C.H.I.P.!
 
-[<< Introduction](Home) - [Part 2: Setting up the CHIP](Part-2.-Setting-up-the-CHIP >>)
+[<< Introduction](Home) - [Part 2: Setting up the CHIP >>](Part-2.-Setting-up-the-CHIP)
