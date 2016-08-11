@@ -1,0 +1,26 @@
+#Internet Connected & Sensor Free Presence Detector with the C.H.I.P.
+---
+
+#Introduction
+
+[PICTURE]
+
+Lots of cool boards for makers and developers have been coming out, and the [C.H.I.P.](https://getchip.com/pages/chip) is one that boasts both built-in WiFi _and_ Bluetooth. What really makes the C.H.I.P. standout, however, is that it _only costs $9_.
+
+You read that right.
+
+So, this WiFi-based presence detector will only cost you $9. And it'll take you hardly any time at all.
+
+```
+Project level: Beginner
+Approximate time to complete: An hour or less
+Cost: Less than what you paid for lunch (ok, maybe not for _you_ but it's close)
+```
+
+**In this step-by-step tutorial, you will:**
+- connect to the C.H.I.P. for the first time
+- setup the C.H.I.P. _without_ a monitor or keyboard/mouse
+- setup the C.H.I.P. to scan for devices on a WiFi network and use that to determine who is "home"
+- stream collected data to a web service you can access from anywhere
+
+[Part 1: Equipment >>](Part-1.-Equipment)
