@@ -32,7 +32,64 @@ screen /dev/tty.usbmodem1***
 
 ## Set Network Preferences
 
+Adding your WiFi network info to the C.H.I.P. is super easy:
 
+```console
+sudo nano /etc/network/interfaces
+```
 
+> If you get prompted for a password, remember, it's always "chip"!
 
+You should see a file with nothing but comments. At the bottom of the file add:
+
+```console
+auto wlan0
+iface wlan0 inet dhcp
+    wpa-ssid YourWiFiSSID
+    wpa-psk YourWiFiPassword
+```
+
+Save and exit with **Ctl-x** and **y**. Now reboot the C.H.I.P. for the settings to update:
+
+```console
+sudo reboot
+```
+
+Once the C.H.I.P. reboots (which is pretty quickly), connect to it again using the same steps as before. We want to a) make sure we actually have an internet connection and b) figure out the IP address so we can [SSH](https://en.wikipedia.org/wiki/Secure_Shell) in.
+
+When you're connected, check your internet connections with:
+
+```console
+sudo ifconfig
+```
+
+> Note: At first I thought that the C.H.I.P. didn't run commands like ifconfig because running without sudo gave an error message sounding like it wasn't installed - so always try sudo if something doesn't work!
+
+You'll see a lot of output, but look for **wlan0**. You need to see two different series of numbers - one is the local address and the other (which should start with 10) is the address we want:
+
+[IFCONFIG OUTPUT]
+
+Write or copy that number down somewhere because you're going to need it.
+
+Shutdown the C.H.I.P. so that you can unplug it from your laptop. This can be done by either pressing and holding the button on the C.H.I.P. for ~10 seconds or by entering:
+
+```console
+sudo shutdown -h now
+```
+
+Plug your power supply into your outlet of choice and then plug it into your C.H.I.P. Using either [the terminal](https://mediatemple.net/community/products/dv/204405144/using-ssh-in-terminal.app-(mac-os-x)) or [PUTTY](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-), establish an SSH connection with the C.H.I.P. using the IP address you just wrote down _or_ you can try chip.local:
+
+```console
+ssh chip@IPADDRESS
+```
+
+```console
+ssh chip@chip.local
+```
+
+> Note: If you receive a permissions error, you may need to use sudo. Be cautious though - this is your laptop's password, not the C.H.I.P.'s! You should always pay careful attention when using sudo. On something like the C.H.I.P. it's not such a big deal, but on your personal or work laptop it could be!
+
+Once you're in it'll look the same as when you connected through the USB cable. Now we're ready to start the fun stuff!
+
+[<< Part 2: Setting up the CHIP](Part-2.-Setting-up-the-CHIP) - [Part 3: Presence Detection >>](Part-3.-Presence-Detection)
 
