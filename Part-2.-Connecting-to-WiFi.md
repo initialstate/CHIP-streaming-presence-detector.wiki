@@ -67,7 +67,16 @@ sudo ifconfig
 
 You'll see a lot of output, but look for **wlan0**. You need to see two different series of numbers - one is the local address and the other (which should start with 10) is the address we want:
 
-[IFCONFIG OUTPUT]
+```console
+wlan0     Link encap:Ethernet  HWaddr cc:79:cf:21:c8:eb
+          inet addr:10.10.7.192  Bcast:10.10.7.255  Mask:255.255.252.0
+          inet6 addr: fe80::ce79:cfff:fe21:c8eb/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:199 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:74 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:45570 (44.5 KiB)  TX bytes:12253 (11.9 KiB)
+```
 
 Write or copy that number down somewhere because you're going to need it.
 
