@@ -80,6 +80,8 @@ wlan0     Link encap:Ethernet  HWaddr cc:79:cf:21:c8:eb
 
 Write or copy that number down somewhere because you're going to need it.
 
+> If you don't see a number, then you might not have an internet connection. You can test to make sure your SSID and password work by entering them in the following line: ```sudo nmcli d wifi connect WIFISSID password WIFIPW ifname wlan0```
+
 Shutdown the C.H.I.P. so that you can unplug it from your laptop. This can be done by either pressing and holding the button on the C.H.I.P. for ~10 seconds or by entering:
 
 ```console
