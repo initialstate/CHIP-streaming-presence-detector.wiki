@@ -88,7 +88,7 @@ Shutdown the C.H.I.P. so that you can unplug it from your laptop. This can be do
 sudo shutdown -h now
 ```
 
-Plug your power supply into your outlet of choice and then plug it into your C.H.I.P. Using either [the terminal](https://mediatemple.net/community/products/dv/204405144/using-ssh-in-terminal.app-(mac-os-x)) or [PUTTY](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-), establish an SSH connection with the C.H.I.P. using the IP address you just wrote down _or_ you can try chip.local:
+Plug your power supply into your outlet of choice and then plug it into your C.H.I.P. Using either [the terminal](https://mediatemple.net/community/products/dv/204405144/using-ssh-in-terminal.app-(mac-os-x)) or [PUTTY](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-), establish an SSH connection with the C.H.I.P. using the IP address you just wrote down _or_ you can try setting up [zero configuration networking](http://docs.getchip.com/chip.html#zero-configuration-networking) and use chip.local:
 
 ```console
 ssh chip@IPADDRESS
