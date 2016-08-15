@@ -42,4 +42,6 @@ sudo arp-scan -l | grep PHONEMACADDRESS
 
 If your phone was found, the command will output its address. If it wasn't found, make sure that it is connected to the same WiFi network as the C.H.I.P. You may also need to wake up your device as many devices disappear when not actually accessing the internet.
 
+The last thing we need to install is the Initial State python streamer so that we can stream who's home and who's not!
+
 [<< Part 3: Presence Detection](Part-3.-Presence-Detection) - [Part 3: Initial State >>](Part-3.-Initial-State)
