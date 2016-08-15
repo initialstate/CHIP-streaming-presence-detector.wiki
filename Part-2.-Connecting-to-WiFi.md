@@ -1,6 +1,6 @@
-The entire reason the C.H.I.P. is awesome is it's built-in WiFi, so let's get connected!
+<img src="https://cloud.githubusercontent.com/assets/10930201/17674145/fa4b4aea-62e9-11e6-97e1-c06248e9428f.JPG" align=left width=350>
 
-[PICTURE]
+The entire reason the C.H.I.P. is awesome is it's built-in WiFi, so let's get connected!
 
 First, connect the C.H.I.P. to your laptop with the USB cable. Communicating with the C.H.I.P. differs between Windows and Mac:
 
