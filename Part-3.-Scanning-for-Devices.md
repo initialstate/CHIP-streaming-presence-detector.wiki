@@ -16,7 +16,7 @@ You should see a list of devices and corresponding MAC addresses run down the sc
 
 So we can see connected devices! But we want to know when a particular device is connected, which means we need to know that device's MAC address. I decided that my phone was the best device to use to detect my presence, so I looked up how to get it's address.
 
-** On an iPhone
+## On an iPhone
 * Go to Settings
 * -> General
 * -> About
