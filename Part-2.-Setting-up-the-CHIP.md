@@ -1,6 +1,6 @@
 I talked a little bit about the C.H.I.P. earlier, and all we're using it for is it's built-in WiFi and Python, but here's a look at all the other stuff you could hook up to it:
 
-[PICTURE]
+![chippinsboth](https://cloud.githubusercontent.com/assets/10930201/17674134/e410591e-62e9-11e6-9a7c-bea95913428a.jpg)
 
 So many possibilities.
 
