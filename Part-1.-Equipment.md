@@ -1,4 +1,4 @@
-[PICTURE]
+![chipequipment](https://cloud.githubusercontent.com/assets/10930201/17674114/c8bfefc6-62e9-11e6-8412-f6c1dbaa9249.JPG)
 
 This is maybe the shortest supply list I've ever written:
 * **C.H.I.P.** (https://getchip.com/pages/store)
