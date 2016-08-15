@@ -29,6 +29,9 @@ So we can see connected devices! But we want to know when a particular device is
 * -> Status
 * Scroll down until you see "Wi-Fi MAC Address"
 
+
+***
+
 The series of 12 letters and numbers separated by colons is the phone's MAC address.
 
 
