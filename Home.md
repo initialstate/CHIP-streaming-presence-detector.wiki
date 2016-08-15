@@ -9,7 +9,7 @@ Lots of cool boards for makers and developers have been coming out, and the [C.H
 
 You read that right.
 
-So, this WiFi-based presence detector will only cost you $9. And it'll take you hardly any time at all.
+So, this WiFi-based presence detector will only cost you $9. It'll take you hardly any time at all, and you'll suddenly have a base for triggering all sorts of things when someone is detected.
 
 ```
 Project level: Beginner
