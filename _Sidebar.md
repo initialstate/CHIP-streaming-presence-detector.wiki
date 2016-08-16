@@ -9,4 +9,4 @@
     - [Initial State](Part-3.-Initial-State)
     - [The Code](Part-3.-The-Code)
     - [Your Personal Dashboard](Part-3.-Your-Personal-Dashboard)
-- [**Part 4**: Running Automatically](Part-4.-Running-Automatically)
+    - [Run the Script from Boot](Part-3.-Run-the-Script-from-Boot)
