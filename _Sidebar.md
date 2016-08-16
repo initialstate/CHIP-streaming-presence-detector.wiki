@@ -1,4 +1,4 @@
-## CHIP Streaming Presence Detector
+## C.H.I.P. Streaming Presence Detector
 
 - [Introduction](Home)
 - [**Part 1**: Equipment](Part-1.-Equipment)
@@ -9,3 +9,4 @@
     - [Initial State](Part-3.-Initial-State)
     - [The Code](Part-3.-The-Code)
     - [Your Personal Dashboard](Part-3.-Your-Personal-Dashboard)
+- [**Part 4**: Running Automatically](Part-4.-Running-Automatically)
