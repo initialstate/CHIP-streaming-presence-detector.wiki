@@ -1,4 +1,4 @@
-[PICTURE]
+![chiplaptopscreenie](https://cloud.githubusercontent.com/assets/10930201/17715815/86491db0-63cb-11e6-82be-dd79eb038354.jpg)
 
 After you've confirmed your script is working, go check out your dashboard! You should see some tiles with a large emoji home or "no" sign and then a home.
 
