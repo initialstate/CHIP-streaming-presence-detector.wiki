@@ -119,3 +119,12 @@ for i in range(len(occupant)):
 ```
 
 Because we have multiple devices, we create a thread for each one here. Since threads are almost completely separate from the main script, the keyboard exception is placed inside of the thread function.
+
+Now run the script with:
+```console
+sudo python presence.py
+```
+
+Watch what prints to the terminal to make sure your devices are being detected and that streaming is working. Head over to Initial State to checkout your streams!
+
+[<< Part 3: Initial State](Part-3.-Initial-State) - [Part 3: Your Personal Dashboard >>](Part-3.-Your-Personal-Dashboard)
