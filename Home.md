@@ -22,5 +22,6 @@ Cost: Less than what you paid for lunch (ok, maybe not for _you_ but it's close)
 - setup the C.H.I.P. _without_ a monitor or keyboard/mouse
 - setup the C.H.I.P. to scan for devices on a WiFi network and use that to determine who is "home"
 - stream collected data to a web service you can access from anywhere
+- setup a "service" to run your script every time the C.H.I.P. boots up
 
 [Part 1: Equipment >>](Part-1.-Equipment)
