@@ -39,7 +39,7 @@ sudo systemctl enable /etc/systemd/system/presence.service
 sudo service presence start
 ```
 
-> Note: You won't see any of the debug output you did when running the script manually. Check Initial State to see if any new events have come in! You could even set up your script to stream the debug info instead of print it, but that would be a lot of streaming!
+> Note: You won't see any of the debug output you did when running the script manually. Check Initial State to see if any new events have come in! You could even set up your script to stream the debug info instead of print it, but that would be a lot of events!
 
 * And you can check the status of the process with:
 ```console
@@ -47,3 +47,7 @@ sudo service presence status -l
 ```
 
 Reboot your C.H.I.P. and see if it's working!
+
+Now that that's all done, you can think of cool things to trigger whenever a presence is sensed and just edit the presence.py file!
+
+[<< Part 3: Your Personal Dashboard](Part-3.-Your-Personal-Dashboard)
