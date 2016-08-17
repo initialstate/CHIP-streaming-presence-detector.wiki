@@ -14,7 +14,7 @@ So, this WiFi-based presence detector will only cost you $9. It'll take you hard
 ```
 Project level: Beginner
 Approximate time to complete: An hour or less
-Cost: Less than what you paid for lunch (ok, maybe not for _you_ but it's close)
+Cost: Less than what you paid for lunch (ok, maybe not for you but it's close)
 ```
 
 **In this step-by-step tutorial, you will:**
