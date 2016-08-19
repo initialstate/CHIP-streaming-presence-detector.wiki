@@ -50,4 +50,4 @@ Reboot your C.H.I.P. and see if it's working!
 
 Now that that's all done, you can think of cool things to trigger whenever a presence is sensed and just edit the presence.py file!
 
-[<< Part 3: Your Personal Dashboard](Part-3.-Your-Personal-Dashboard)
+[<< Part 3: Your Personal Dashboard](Part-3.-Your-Personal-Dashboard) - [Part 4: (Bonus) Text Alerts >>](Part-4.-(Bonus)-Text-Alerts)
