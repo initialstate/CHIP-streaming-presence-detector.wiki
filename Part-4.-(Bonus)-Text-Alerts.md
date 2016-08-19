@@ -2,7 +2,7 @@
 
 > Note: You will need to be on the [Pro plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
 
-We are going to follow the Trigger notification setup process outlined at [http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
+We are going to follow the Trigger notification setup process outlined at [here](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
 
 Just click on the shelf icon (in the top tray to the left of the Initial State logo) if it's not already open, and click on "settings" beneath your "Who's Home?" bucket name. Click on the "Triggers" tab in the settings menu. 
 
