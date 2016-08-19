@@ -10,4 +10,4 @@
     - [The Code](Part-3.-The-Code)
     - [Your Personal Dashboard](Part-3.-Your-Personal-Dashboard)
     - [Run the Script from Boot](Part-3.-Run-the-Script-from-Boot)
-- [**Bonus**: Text Alerts](Bonus.-Text-Alerts)
+- [**Part 4**: (Bonus) Text Alerts](Part-4.-(Bonus)-Text-Alerts)
