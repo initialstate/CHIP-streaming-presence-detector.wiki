@@ -8,7 +8,7 @@ Just click on the shelf icon (in the top tray to the left of the Initial State l
 
 You'll want to set up your triggers like mine on the left. Select the data stream to trigger on (you can use the drop-down list to select from existing streams once a data bucket has loaded or you can type in the stream name/key manually; *note Safari does not support HTML5 dropdown lists). In my example screenshot, I selected both "Rachel" and "Josh".
 
-Select the conditional operator, in this case '=', and set it equal to either present (which I symbolized with the emoji 🏡 , aka ":house_with_garden:") or whatever you used for not present.
+Select the conditional operator, in this case '=', and set it equal to either present (which I symbolized with the emoji 🏡 , aka "house_with_garden") or whatever you used for not present.
 
 Click the '+' button to add the Trigger condition and choose either email or SMS. Click the '+' button to add the action. You'll need to input any verification code if adding a new phone number or email to complete setup. Click done to return to the main screen.
 
