@@ -1,8 +1,6 @@
 <img width="250" alt="chiptriggers" align="left" src="https://cloud.githubusercontent.com/assets/10930201/17817725/805ebc84-6605-11e6-8249-b856d31bed01.png">If you want a text or email alert every time someone's device leaves or arrives, you can easily set it up inside of Initial State!
 
-> Note: You will need to be on the [Individual plan](http://blog.initialstate.com/major-release-unlimited-smsemail-triggers/) to use triggers
-
-We are going to follow the Trigger notification setup process outlined at [here](http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger).
+We are going to follow the Trigger notification setup process outlined at [here](https://support.initialstate.com/hc/en-us/articles/360002992631-Getting-Started-with-Triggers-Step-By-Step-Test-?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20CHIP%20-%20%5BSU%5D%20-%20Trigger%20Support).
 
 Just click on the shelf icon (in the top tray to the left of the Initial State logo) if it's not already open, and click on "settings" beneath your "Who's Home?" bucket name. Click on the "Triggers" tab in the settings menu. 
 
