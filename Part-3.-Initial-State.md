@@ -1,7 +1,7 @@
 We want to stream a message every time someone enters or leaves the area to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device.
 
 ### Step 1: Register for Initial State Account
-Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
+Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20CHIP%20-%20%5BSU%5D%20-%20Sign%20up) and create a new account.
 
 ### Step 2: Install the ISStreamer
 Before we can install the streamer, we need to install the [cURL tool](https://curl.haxx.se/). This can be done in the C.H.I.P. GUI using the Synaptic Package Manager (Computer Things! -> Settings) or via the command line:
